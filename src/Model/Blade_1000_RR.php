@@ -1,6 +1,7 @@
 <?php
 
 namespace Model;
+use Model\Beach_Buggy;
 
 class Blade_1000_RR extends Beach_Buggy {
     private $barras_Dinamicas;

@@ -1,6 +1,7 @@
 <?php
 
 namespace Model;
+use Model\Beach_Buggy;
 
 class Warp extends Beach_Buggy{
     private $suspencion_Magnetica;

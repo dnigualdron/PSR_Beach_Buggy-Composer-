@@ -1,6 +1,7 @@
 <?php
 
 namespace Model;
+use Model\Beach_Buggy;
 
 class Twin_Mill extends Beach_Buggy{
     private $doble_Motor;

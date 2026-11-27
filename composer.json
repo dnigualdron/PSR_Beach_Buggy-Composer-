@@ -1,0 +1,19 @@
+{
+    "name": "daniela/psr_beach_buggy",
+    "description": "Proceso de aprendizaje con el Composer de forma automatica",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Model\\": "src/Model/",
+            "View\\": "src/View/",
+            "Controller\\": "src/Controller/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dni-gualdron",
+            "email": "danielagualdron8@gmail.com"
+        }
+    ],
+    "require": {}
+}

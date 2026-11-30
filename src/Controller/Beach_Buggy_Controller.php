@@ -7,8 +7,6 @@ use Model\Blade_1000_RR;
 use Model\Warp;
 use Model\Twin_Mill;
 
-require_once __DIR__ . "/../View/VistaBeachBuggy.php";
-
 class Beach_Buggy_Controller{
     private $vista;
     /**
